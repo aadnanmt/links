@@ -42,7 +42,7 @@ body {
 }
 
 .container {
-  max-width: 560px;
+  max-width: 380px;
   width: 100%;
   margin: 0 auto;
 }
@@ -55,7 +55,7 @@ body {
 .profile-img {
   width: 128px;
   height: 128px;
-  border-radius: var(--s1);
+  border-radius: var(--s8);
   object-fit: cover;
   margin-bottom: var(--s2); /* 16px, img to name */
   border: 1px solid var(--color-border);
